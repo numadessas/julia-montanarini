@@ -81,8 +81,9 @@ function prepararDesenho(el) {
 const observador = new IntersectionObserver((entradas) => {
   entradas.forEach(e => {
     if (e.intersectionRatio >= 0.25) {
-      // dois frames pra garantir que o estado inicial foi pintado
-      requestAnimationFrame(() => requestAnimationFrame(() => e.target.classList.add('is-on')));
+      // força o navegador a aplicar o estado inicial antes de animar
+      e.target.getBoundingClientRect();
+      e.target.classList.add('is-on');
     } else if (!e.isIntersecting) {
       e.target.classList.remove('is-on');
     }
