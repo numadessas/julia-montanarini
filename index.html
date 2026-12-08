@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR" data-tema="escuro">
+<html lang="pt-BR" data-tema="claro">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -32,14 +32,10 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
-  <meta name="theme-color" content="#000000">
-  <!-- tema: escolha salva, senão segue o sistema (antes do CSS, pra não piscar) -->
+  <meta name="theme-color" content="#f4f4f1">
+  <!-- tema: claro é o padrão; o escuro fica salvo se a pessoa escolher (antes do CSS, pra não piscar) -->
   <script>
-    (function () {
-      var t = localStorage.getItem('tema') ||
-        (matchMedia('(prefers-color-scheme: light)').matches ? 'claro' : 'escuro');
-      document.documentElement.dataset.tema = t;
-    })();
+    document.documentElement.dataset.tema = localStorage.getItem('tema') === 'escuro' ? 'escuro' : 'claro';
   </script>
 
   <!-- Fontes -->
