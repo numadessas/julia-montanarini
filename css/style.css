@@ -1,14 +1,12 @@
 /* ==========================================================
    Júlia Montanarini — site
-   Cores: preto + RGB. O RGB só entra em destaques, detalhes,
-   fundos e ilustrações. A logo fica sempre em preto ou branco.
+   Cores: preto + vermelho (pedido da Júlia). O vermelho só entra
+   em poucos destaques. A logo fica sempre em preto ou branco.
    ========================================================== */
 :root {
   --preto: #000000;
   --claro: #f4f4f1;
   --r: #ff2a1f;
-  --g: #00e05a;
-  --b: #2f4bff;
 
   /* tema (escuro é o padrão; o claro está em [data-tema="claro"]) */
   --fundo: var(--preto);
@@ -35,7 +33,7 @@ body {
   -webkit-font-smoothing: antialiased;
   transition: background .4s, color .4s;
 }
-::selection { background: var(--b); color: var(--claro); }
+::selection { background: var(--r); color: var(--claro); }
 img, video, svg { display: block; max-width: 100%; }
 a { color: inherit; }
 h1, h2, h3 { font-weight: 400; line-height: 1.05; margin: 0; letter-spacing: -.02em; }
@@ -46,7 +44,7 @@ p { margin: 0; }
   background: var(--texto); color: var(--fundo); padding: 8px 14px;
 }
 .skip:focus { left: 8px; }
-:focus-visible { outline: 2px solid var(--g); outline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--r); outline-offset: 3px; }
 
 .rotulo {
   font: 500 12px/1 var(--f-mono);
@@ -55,10 +53,8 @@ p { margin: 0; }
   margin-bottom: 1.4em;
   color: var(--acento, var(--texto));
 }
-/* cada seção tem uma cor de detalhe */
+/* vermelho só nos rótulos de sobre e orçamento */
 .sobre { --acento: var(--r); }
-.trabalhos { --acento: var(--g); }
-.loja { --acento: var(--b); }
 .orcamento { --acento: var(--r); }
 
 /* ---------- Botões ---------- */
@@ -79,9 +75,9 @@ p { margin: 0; }
 /* chamada principal (orçamento) em vermelho */
 .botao--destaque { background: var(--r); color: var(--preto); border-color: var(--r); }
 .botao--destaque:hover { background: var(--texto); border-color: var(--texto); color: var(--fundo); }
-/* WhatsApp em verde */
-.botao--zap { background: var(--g); color: var(--preto); border-color: var(--g); }
-.botao--zap:hover { background: var(--texto); border-color: var(--texto); color: var(--fundo); }
+/* WhatsApp: sólido na cor do texto */
+.botao--zap { background: var(--texto); color: var(--fundo); border-color: var(--texto); }
+.botao--zap:hover { background: var(--r); border-color: var(--r); color: var(--preto); }
 .botao--linha { background: transparent; color: var(--texto); }
 .botao--linha:hover { background: var(--texto); color: var(--fundo); }
 
@@ -89,7 +85,7 @@ p { margin: 0; }
   font: 500 13px/1 var(--f-mono); text-transform: uppercase; letter-spacing: .1em;
   text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 6px;
 }
-.link-seta:hover { color: var(--g); }
+.link-seta:hover { color: var(--r); }
 
 /* ---------- Logo (ícone priorizado) ---------- */
 .logo-icone {
@@ -118,9 +114,9 @@ p { margin: 0; }
 /* no fundo claro, texto colorido perde contraste: vira etiqueta preenchida */
 [data-tema="claro"] .rotulo {
   display: inline-block; padding: 6px 8px;
-  background: var(--acento, var(--texto)); color: var(--preto);
+  background: var(--acento, var(--texto)); color: var(--fundo);
 }
-[data-tema="claro"] .tags li { background: var(--cor); color: var(--preto); border-color: var(--cor); }
+[data-tema="claro"] .tags li { background: var(--cor); color: var(--fundo); border-color: var(--cor); }
 
 /* ---------- Topo ---------- */
 .topo {
@@ -190,9 +186,6 @@ p { margin: 0; }
   letter-spacing: .3em; text-transform: uppercase;
 }
 .hero__colunas span:first-child { border-left: 0; }
-.hero__colunas span:nth-child(1) { color: var(--r); }
-.hero__colunas span:nth-child(2) { color: var(--g); }
-.hero__colunas span:nth-child(3) { color: var(--b); }
 
 .hero__conteudo {
   position: relative; z-index: 2;
@@ -238,9 +231,7 @@ p { margin: 0; }
   font: 500 12px/1 var(--f-mono); text-transform: uppercase; letter-spacing: .1em;
   border: 1px solid var(--cor); color: var(--cor); border-radius: 999px; padding: 10px 14px;
 }
-.tags li:nth-child(3n+1) { --cor: var(--r); }
-.tags li:nth-child(3n+2) { --cor: var(--g); }
-.tags li:nth-child(3n) { --cor: var(--b); }
+.tags li { --cor: var(--texto); }
 
 /* ---------- Seções escuras ---------- */
 .trabalhos, .orcamento, .loja { border-top: 1px solid var(--linha); }
@@ -287,7 +278,7 @@ p { margin: 0; }
   opacity: .7;
 }
 .moldura--vazia .moldura__foto > .draw {
-  inset: 18% 22%; width: auto; height: auto; color: var(--g);
+  inset: 18% 22%; width: auto; height: auto; color: var(--texto);
 }
 .moldura--vazia .draw svg { width: 100%; height: 100%; }
 
@@ -296,7 +287,7 @@ p { margin: 0; }
   position: relative; overflow: hidden;
   padding: clamp(80px, 10vw, 140px) var(--pad);
   display: grid; place-items: center;
-  background: var(--b);
+  background: var(--r);
   color: var(--preto);
 }
 .faixa__ilustra { width: clamp(260px, 42vw, 620px); position: relative; z-index: 1; color: var(--preto); }
@@ -329,11 +320,9 @@ p { margin: 0; }
   background: var(--card);
   display: grid; place-items: center;
 }
-.produto:nth-child(3n+1) { --card: var(--g); }
-.produto:nth-child(3n+2) { --card: var(--r); }
-.produto:nth-child(3n) { --card: var(--b); }
+.produto { --card: color-mix(in srgb, var(--texto) 7%, var(--fundo)); }
 .produto__img > img { width: 100%; height: 100%; object-fit: cover; }
-.produto__img > .draw { position: absolute; inset: 14%; color: var(--preto); }
+.produto__img > .draw { position: absolute; inset: 14%; color: var(--texto); }
 .produto__img > .draw svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 
 /* Cantoneira: o SVG é o canto inferior esquerdo; os outros são espelhados */
@@ -356,7 +345,7 @@ p { margin: 0; }
   display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
   gap: clamp(32px, 6vw, 110px); align-items: center;
 }
-.orcamento__ilustra { width: min(100%, 380px); justify-self: center; color: var(--b); }
+.orcamento__ilustra { width: min(100%, 380px); justify-self: center; color: var(--texto); }
 .orcamento__caixa { max-width: 640px; }
 .orcamento__caixa h2 { font-size: clamp(38px, 5vw, 80px); margin-bottom: .4em; }
 .orcamento__caixa > p:not(.rotulo) { opacity: .85; margin-bottom: 2em; }
@@ -374,7 +363,7 @@ p { margin: 0; }
   text-transform: none; letter-spacing: 0;
 }
 .form input::placeholder, .form textarea::placeholder { color: var(--linha-forte); }
-.form input:focus, .form textarea:focus { outline: 0; border-color: var(--g); }
+.form input:focus, .form textarea:focus { outline: 0; border-color: var(--r); }
 .form__linha { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 .form__botoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
 .form__erro { color: var(--r); font-size: 14px; }
@@ -389,10 +378,10 @@ p { margin: 0; }
 .rodape address { font-style: normal; opacity: .8; }
 .rodape nav { display: flex; gap: 20px; font: 500 12px/1 var(--f-mono); text-transform: uppercase; letter-spacing: .1em; }
 .rodape nav a { text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 4px; }
-.rodape nav a:hover { color: var(--g); }
+.rodape nav a:hover { color: var(--r); }
 .rodape__copy { grid-column: 1 / -1; font: 400 12px/1 var(--f-mono); opacity: .5; }
 .rodape__copy a { text-decoration: none; border-bottom: 1px solid currentColor; }
-.rodape__copy a:hover { color: var(--g); }
+.rodape__copy a:hover { color: var(--r); }
 
 /* ==========================================================
    Animação: traços se desenham em sequência, depois a forma preenche
@@ -420,7 +409,7 @@ p { margin: 0; }
   transition: fill-opacity 1.1s ease var(--preench, 2s);
 }
 .draw { --furo: var(--fundo); }
-.faixa .draw { --furo: var(--b); }
+.faixa .draw { --furo: var(--r); }
 .produto .draw { --furo: var(--card); }
 
 /* movimento reduzido: tudo preenchido, sem animação */
