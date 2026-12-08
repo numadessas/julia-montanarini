@@ -1,0 +1,52 @@
+Este repositório tem duas licenças diferentes:
+1. CÓDIGO (HTML, CSS, JavaScript): licença MIT, autoria de Numa.
+2. CONTEÚDO (ilustrações, logo, fotos, vídeos e textos): todos os direitos
+   reservados a Júlia Montanarini.
+
+This repository is dual-licensed:
+1. CODE (HTML, CSS, JavaScript): MIT License, authored by Numa.
+2. CONTENT (illustrations, logo, photos, videos and texts): all rights
+   reserved to Júlia Montanarini.
+
+------------------------------------------------------------------------------
+1. CÓDIGO / CODE — MIT License
+------------------------------------------------------------------------------
+
+Copyright (c) 2026 Numa (https://numadessas.com.br)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+------------------------------------------------------------------------------
+2. CONTEÚDO / CONTENT — Todos os direitos reservados / All rights reserved
+------------------------------------------------------------------------------
+
+Copyright (c) 2026 Júlia Montanarini. Todos os direitos reservados.
+
+Arquivos nas pastas svg/, img/ e video/, os ícones (favicon*, apple-touch-icon,
+icon-*) e os textos do site são obras de Júlia Montanarini (ilustrações,
+marca, tatuagens fotografadas e textos). Não podem ser copiados, reproduzidos,
+modificados nem usados, inclusive como referência para tatuagem, sem
+autorização prévia e por escrito da autora. A licença MIT acima NÃO se aplica
+a esses arquivos.
+
+Files in svg/, img/ and video/, the icons (favicon*, apple-touch-icon,
+icon-*) and the site's texts are works by Júlia Montanarini (illustrations,
+brand, photographed tattoos and texts). They may not be copied, reproduced,
+modified or used, including as tattoo reference, without the author's prior
+written permission. The MIT License above does NOT apply to these files.
