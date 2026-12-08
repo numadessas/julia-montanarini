@@ -101,6 +101,24 @@ document.querySelectorAll('.draw[data-svg]').forEach(async el => {
 });
 
 /* ==========================================================
+   Tema claro / escuro
+   ========================================================== */
+const raiz = document.documentElement;
+const metaCor = document.querySelector('meta[name="theme-color"]');
+const btnTema = document.querySelector('.tema-btn');
+function aplicarTema(t) {
+  raiz.dataset.tema = t;
+  metaCor?.setAttribute('content', t === 'claro' ? '#f4f4f1' : '#000000');
+  btnTema?.setAttribute('aria-pressed', t === 'claro');
+}
+aplicarTema(raiz.dataset.tema);
+btnTema?.addEventListener('click', () => {
+  const t = raiz.dataset.tema === 'claro' ? 'escuro' : 'claro';
+  localStorage.setItem('tema', t);
+  aplicarTema(t);
+});
+
+/* ==========================================================
    Topo: fica sólido depois do hero
    ========================================================== */
 const topo = document.querySelector('.topo');

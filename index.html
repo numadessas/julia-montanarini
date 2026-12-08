@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-tema="escuro">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -33,6 +33,14 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
   <meta name="theme-color" content="#000000">
+  <!-- tema: escolha salva, senão segue o sistema (antes do CSS, pra não piscar) -->
+  <script>
+    (function () {
+      var t = localStorage.getItem('tema') ||
+        (matchMedia('(prefers-color-scheme: light)').matches ? 'claro' : 'escuro');
+      document.documentElement.dataset.tema = t;
+    })();
+  </script>
 
   <!-- Fontes -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -87,6 +95,9 @@
       <a href="#trabalhos">Trabalhos</a>
       <a href="#loja">À venda</a>
       <a href="#orcamento" class="is-destaque">Orçamento</a>
+      <button class="tema-btn" type="button" aria-label="Alternar modo claro e escuro">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+      </button>
     </nav>
   </header>
 
