@@ -39,7 +39,9 @@ function prepararDesenho(el) {
   const larguraTela = svg.getBoundingClientRect().width || 300;
   // traço de ~1.4px na tela, convertido pra unidades do viewBox
   const sw = (vb.width / larguraTela) * 1.4;
-  const dur = parseFloat(el.dataset.dur || 2.4);
+  // data-vel acelera tudo (1 = normal, 1.6 = 60% mais rápido)
+  const vel = parseFloat(el.dataset.vel || 1);
+  const dur = parseFloat(el.dataset.dur || 2.4) / vel;
 
   // Cada forma vira: preenchimento (original, mantém os furos certos)
   // + um traço por sub-caminho, que se desenham em sequência.
@@ -62,7 +64,7 @@ function prepararDesenho(el) {
   });
 
   // espalha os inícios ao longo de no máximo ~1.8s
-  const passo = Math.min(0.22, 1.8 / Math.max(tracos.length, 1));
+  const passo = Math.min(0.22, 1.8 / Math.max(tracos.length, 1)) / vel;
   tracos.forEach((t, i) => {
     let len = 1000;
     try { len = Math.ceil(t.getTotalLength()); } catch (e) {}
