@@ -2,9 +2,9 @@
    CONFIGURAÇÃO — ajuste aqui
    ========================================================== */
 const CONFIG = {
-  // Número com DDI + DDD, só dígitos. TODO: número real da Júlia
+  // Número com DDI + DDD, só dígitos. TODO: número real da Julia
   whatsapp: '5511900000000',
-  // TODO: e-mail real da Júlia (vazio = botão de e-mail escondido)
+  // TODO: e-mail real da Julia (vazio = botão de e-mail escondido)
   email: '',
 };
 
@@ -133,7 +133,7 @@ new IntersectionObserver(([e]) => {
 const linkWhats = (msg) => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;
 
 document.querySelectorAll('.js-whats').forEach(a => {
-  a.href = linkWhats(a.dataset.msg || 'Oi Júlia!');
+  a.href = linkWhats(a.dataset.msg || 'Oi Julia!');
   a.target = '_blank';
   a.rel = 'noopener';
 });
@@ -160,7 +160,7 @@ form?.addEventListener('submit', (ev) => {
   erro.hidden = true;
 
   const linhas = [
-    `Oi Júlia! Meu nome é ${d.nome.trim()} e quero um orçamento.`,
+    `Oi Julia! Meu nome é ${d.nome.trim()} e quero um orçamento.`,
     '',
     `Ideia: ${d.ideia.trim()}`,
     d.local?.trim() ? `Local do corpo: ${d.local.trim()}` : null,

@@ -1,9 +1,9 @@
-# Site Júlia Montanarini
+# Site Julia Montanarini
 
-Portfolio da tatuadora Júlia Montanarini (Aclimação, São Paulo).
+Portfolio da tatuadora Julia Montanarini (São Paulo). Estilos: freehand, ornamental, bold line e blackwork ("tribal" só no SEO, nunca visível).
 Publicado em https://numadessas.com.br/julia-montanarini/ via GitHub Pages.
 
-Design e código: [Numa](https://numadessas.com.br). Ilustrações, marca e fotos: Júlia Montanarini. Ver [LICENSE](LICENSE).
+Design e código: [Numa](https://numadessas.com.br). Ilustrações, marca e fotos: Julia Montanarini. Ver [LICENSE](LICENSE).
 
 HTML/CSS/JS puro, sem build. Rodar local: `python -m http.server 5173` dentro desta pasta
 (as ilustrações são carregadas via fetch, então não abrem com duplo clique no arquivo).
@@ -17,7 +17,7 @@ HTML/CSS/JS puro, sem build. Rodar local: `python -m http.server 5173` dentro de
 - [ ] Fotos das meias e da série em madeira → trocar o `<div class="draw">` do produto por `<img>`.
 - [ ] Endereço completo (se ela quiser) → JSON-LD `streetAddress` no `index.html`.
 - [ ] Criar/vincular Perfil da Empresa no Google (maior ganho de SEO local "tatuagem Aclimação").
-- [ ] Revisar textos com a Júlia.
+- [ ] Revisar textos com a Julia.
 
 ## Onde está cada coisa
 - `svg/` ilustrações, moldura (viewBox recortado), cantoneira (recortada), logo

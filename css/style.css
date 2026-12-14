@@ -1,6 +1,6 @@
 /* ==========================================================
-   Júlia Montanarini — site
-   Cores: preto + vermelho (pedido da Júlia). O vermelho só entra
+   Julia Montanarini — site
+   Cores: preto + vermelho (pedido da Julia). O vermelho só entra
    em poucos destaques. A logo fica sempre em preto ou branco.
    ========================================================== */
 :root {
@@ -172,21 +172,6 @@ p { margin: 0; }
     radial-gradient(ellipse at center, rgba(0,0,0,.35), rgba(0,0,0,.75)),
     linear-gradient(to bottom, rgba(0,0,0,.5), transparent 30%, transparent 70%, rgba(0,0,0,.75));
 }
-.hero__colunas {
-  position: absolute; inset: 0;
-  display: grid; grid-template-columns: repeat(3, 1fr);
-  pointer-events: none;
-}
-.hero__colunas span {
-  border-left: 1px solid rgba(255,255,255,.2);
-  display: flex; justify-content: flex-end;
-  padding: 0 0 36px 14px;
-  writing-mode: vertical-rl;
-  font: 500 clamp(12px, 1vw, 14px)/1 var(--f-mono);
-  letter-spacing: .3em; text-transform: uppercase;
-}
-.hero__colunas span:first-child { border-left: 0; }
-
 .hero__conteudo {
   position: relative; z-index: 2;
   display: flex; flex-direction: column; align-items: center; text-align: center;
@@ -251,7 +236,7 @@ p { margin: 0; }
 }
 .trabalhos .link-seta { display: table; margin-inline: auto; }
 
-/* A moldura é o SVG da Júlia por cima da foto; a foto é cortada na proporção dela */
+/* A moldura é o SVG da Julia por cima da foto; a foto é cortada na proporção dela */
 .moldura { margin: 0; }
 .moldura__foto {
   position: relative;
@@ -425,8 +410,6 @@ p { margin: 0; }
   .sobre, .orcamento { grid-template-columns: 1fr; }
   .sobre__ilustra { width: 46%; max-width: 220px; }
   .orcamento__ilustra { width: 40%; max-width: 200px; order: 2; }
-  .hero__colunas { grid-template-columns: repeat(2, 1fr); }
-  .hero__colunas span:last-child { display: none; }
   .rodape { grid-template-columns: 1fr; align-items: start; }
 }
 @media (max-width: 560px) {
